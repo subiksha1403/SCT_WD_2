@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChronoPulse | Smart Stopwatch</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <main class="app">
+
+        <!-- HEADER -->
+        <header>
+            <div>
+                <p class="mini-title">PRECISION TIME LAB</p>
+                <h1>Chrono<span>Pulse</span></h1>
+            </div>
+
+            <div class="live-status">
+                <i id="statusDot"></i>
+                <span id="statusText">READY</span>
+            </div>
+        </header>
+
+
+        <!-- MAIN STOPWATCH -->
+        <section class="timer-card">
+
+            <div class="ring" id="ring">
+
+                <div class="ring-content">
+
+                    <div class="time" id="display">
+                        00:00:00
+                    </div>
+
+                    <p id="milliseconds">000 ms</p>
+
+                    <div class="focus-state">
+                        <span>●</span>
+                        <span id="focusText">Waiting for your focus...</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BUTTONS -->
+            <div class="controls">
+
+                <button id="startBtn" class="primary">
+                    <span>▶</span>
+                    START
+                </button>
+
+                <button id="lapBtn" disabled>
+                    <span>◆</span>
+                    LAP
+                </button>
+
+                <button id="resetBtn">
+                    <span>↻</span>
+                    RESET
+                </button>
+
+            </div>
+
+
+            <div class="shortcuts">
+                <span><b>SPACE</b> Start / Pause</span>
+                <span><b>L</b> Record Lap</span>
+                <span><b>R</b> Reset</span>
+            </div>
+
+        </section>
+
+
+        <!-- ANALYTICS -->
+        <section class="stats">
+
+            <div class="stat-box">
+                <small>BEST LAP</small>
+                <strong id="bestLap">--:--:---</strong>
+            </div>
+
+            <div class="stat-box">
+                <small>AVERAGE</small>
+                <strong id="averageLap">--:--:---</strong>
+            </div>
+
+            <div class="stat-box">
+                <small>LAPS</small>
+                <strong id="lapCount">0</strong>
+            </div>
+
+            <div class="stat-box">
+                <small>CONSISTENCY</small>
+                <strong id="score">--%</strong>
+            </div>
+
+        </section>
+
+
+        <!-- LAP HISTORY -->
+        <section class="laps-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="mini-title">SESSION HISTORY</p>
+                    <h2>Lap Timeline</h2>
+                </div>
+
+                <span id="sessionBadge">NO LAPS</span>
+            </div>
+
+            <div id="lapList" class="lap-list">
+
+                <div class="empty">
+                    <div class="empty-icon">⏱</div>
+                    <h3>Your timeline is empty</h3>
+                    <p>Start the stopwatch and create your first lap.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <span>CHRONOPULSE v1.0</span>
+            <span>Measure • Focus • Improve</span>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
